@@ -1,12 +1,11 @@
 import { defineThemeConfig } from 'vuepress-theme-plume'
 import { navbar } from './navbar'
-import { notes } from './notes'
 
 /**
  * @see https://theme-plume.vuejs.press/config/basic/
  */
 export default defineThemeConfig({
-  logo: 'https://theme-plume.vuejs.press/plume.png',
+  logo: '',
 
   appearance: true,  // 配置 深色模式
 
@@ -42,17 +41,15 @@ export default defineThemeConfig({
    * @see https://theme-plume.vuejs.press/config/basic/#profile
    */
   profile: {
-    avatar: '/blogger.jpg',
+    avatar: 'https://github.com/El-12stu.png',
     name: '阿依木拉提',
-    description: 'Share my journey of learning and growth',
+    description: '后端 & AI Agent',
     circle: true,
-    location: 'Chengdu, China',
-    organization: 'UESTC|SE',
+    location: 'Hong Kong',
+    organization: 'UESTC, CUHK',
   },
 
   navbar,
-  notes,
-
   /**
    * 公告板
    * @see https://theme-plume.vuejs.press/guide/features/bulletin/
