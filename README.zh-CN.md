@@ -21,7 +21,7 @@ pnpm docs:preview
 
 ## 发布
 
-推送 `main` 分支的 `docs/`、依赖文件或部署工作流更改后，`.github/workflows/deploy.yml` 会自动构建网站并发布至 `gh-pages`。也可以在 GitHub Actions 页面手动运行该工作流。
+推送 `main` 分支的 `docs/` 或依赖文件更改后，`.github/workflows/deploy.yml` 会自动构建网站并发布至 `gh-pages`。也可以在 GitHub Actions 页面手动运行该工作流。
 
 ## 技术文档
 

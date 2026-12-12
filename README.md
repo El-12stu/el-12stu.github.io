@@ -18,7 +18,7 @@ pnpm docs:preview
 
 ## Deployment
 
-Changes to `docs/`, dependency files, or `.github/workflows/deploy.yml` on `main` trigger the deployment workflow. It builds the site and publishes to `gh-pages`. You can also run the workflow manually from GitHub Actions.
+Changes to `docs/` or dependency files on `main` trigger the deployment workflow. It builds the site and publishes to `gh-pages`. You can also run the workflow manually from GitHub Actions.
 
 ## Documentation
 
